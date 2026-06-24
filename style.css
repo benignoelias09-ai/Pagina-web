@@ -1,0 +1,64 @@
+
+body {
+    background-color: #F5F0E8;
+    color: #FFFFFF;
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 18px;
+}
+
+h1 {
+    color: #1A1208;
+    font-size: 56px;
+    font-style: oblique;
+    text-align: center;
+    animation: color-change 3s infinite;
+}
+
+@keyframes color-change {
+  0%   { color: #A8D8E8; }
+  20%  { color: #649AA8; }
+  40%  { color: #4A88C1; }
+  60%  { color: #2D5F8A; }
+  80%  { color: #294958; }
+  100% { color: #152630; }
+}
+
+p {
+    color: #FFFFFF;
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 16px;
+}
+
+img {
+    width: 500px;
+    border-radius: 40px;
+    border: 5px solid #FD98FB;
+}
+
+.subtitulo1 {
+    color: #FD98FB;
+    text-decoration-color: #D6FF6B;
+}
+
+.subtitulo2 {
+    color: #D6FF6B;
+    text-decoration-color: #eb97e9;
+}
+
+.widget-clima {
+  text-align: center;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #eaf7ff;
+  border-radius: 12px;
+  width: 300px;
+}
+
+.widget-clima h2 {
+  color: #1769aa;
+  font-family: Arial, sans-serif;
+}
+
+.widget-clima iframe {
+  border-radius: 10px;
+}
